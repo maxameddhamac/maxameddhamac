@@ -1,42 +1,17 @@
-# 👋 Hi, I'm a Software Engineering Student!
+# 👋 Hi, I'm Mohamed Dhamac
 
-### 💻 Aspiring Full Stack Developer | Problem Solver | Lifelong Learner
+🎓 Software Engineering Student | 💻 Aspiring Full Stack Developer
 
-Welcome to my GitHub profile! I'm passionate about software development and building practical applications that solve real-world problems.
+Passionate about building practical software solutions and exploring modern technologies.
 
-## 🚀 About Me
+### 🛠️ Tech Stack
+JavaScript · Python · React · Next.js · Node.js · Express · MongoDB · SQL
 
-- 🎓 Software Engineering University Student.
-- 💻 Aspiring Full Stack Developer.
-- 🌱 Continuously learning and improving my development skills.
-- 🔭 Building real-world software projects.
-- 📍 Hargeisa, Somaliland.
-- 🎯 My goal is to become a professional Software Engineer.
+### 🚀 Featured Projects
+- 🏫 **Dalloodho School Management System** – School management platform.
+- 🇸🇴 **[Somali-Skills](https://github.com/maxameddhamac/Somali-Skills)** – Open-source AI skills in Somali.
+- 📚 **Somaliland Library** – Digital library platform.
 
-## 🛠️ Tech Stack
+### 📍 Hargeisa, Somaliland
 
-- **Languages:** JavaScript, Python
-- **Frontend:** HTML, CSS, React.js, Next.js
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB, SQL
-- **Tools:** Git, GitHub, VS Code
-
-## 📌 Featured Project
-
-### 🏫 Dalloodho Primary School Management System
-
-A school management system designed to simplify school administration, including student management, teachers, attendance, examinations, and fees.
-
-## 📚 Currently Learning
-
-- Full Stack Web Development
-- Backend Development
-- REST APIs
-- Database Management
-- Software Engineering
-
-## 🤝 Let's Connect
-
-I'm always open to learning, collaboration, and exciting software development opportunities.
-
-**Thanks for visiting my profile! ⭐**
+*Always learning. Always building. 🚀*
