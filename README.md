@@ -1,17 +1,20 @@
-# 👋 Hi, I'm Mohamed Dhamac
+Mohamed Dhamac
 
-🎓 Software Engineering Student | 💻 Aspiring Full Stack Developer
+Founder & CEO of Somaliland Library · Full-stack developer
 
-Passionate about building practical software solutions and exploring modern technologies.
+I build web applications with Next.js, Node.js and MongoDB, from the database to the deployed product. I am based in Hargeisa, Somaliland.
 
-### 🛠️ Tech Stack
-JavaScript · Python · React · Next.js · Node.js · Express · MongoDB · SQL
+Featured project
 
-### 🚀 Featured Projects
-- 🏫 **Dalloodho School Management System** – School management platform.
-- 🇸🇴 **[Somali-Skills](https://github.com/maxameddhamac/Somali-Skills)** – Open-source AI skills in Somali.
-- 📚 **Somaliland Library** – Digital library platform.
+Somali-Skills
+Twenty open-source skills that make AI coding assistants answer clearly in Somali: debugging, deployment, SQL, Git, security and more. Works with Claude Code, Cursor, GitHub Copilot and ChatGPT.
 
-### 📍 Hargeisa, Somaliland
+Skills
 
-*Always learning. Always building. 🚀*
+Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS
+Backend: Node.js, Express, REST APIs, MongoDB, SQL, PHP
+Deployment: Vercel, Render, Cloudflare, Git, GitHub
+
+Contact
+
+LinkedIn · X · somaliland-library.com
